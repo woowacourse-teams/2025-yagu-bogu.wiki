@@ -15,13 +15,17 @@
 
 ### 📌 기술 스택 정리
   - 🍃 [BE](https://scented-allosaurus-6df.notion.site/BE-22cad073c10b800294add480c55384d1?source=copy_link)
-  - 🤖 [AN]()
+  - 🤖 [AN](https://scented-allosaurus-6df.notion.site/AN-22dad073c10b80bdaebee64f5ecb73d3?source=copy_link)
 
 ### 📌 컨벤션
   - 코딩 컨벤션
     - 🍃 [BE](https://scented-allosaurus-6df.notion.site/BE-22cad073c10b80448e3de07c5c8b3a09?source=copy_link)
-    - 🤖 [AN]()
+    - 🤖 [AN](https://scented-allosaurus-6df.notion.site/AN-22dad073c10b80b288d4d456cb893e33?source=copy_link)
   - [공통 Git 컨벤션](https://scented-allosaurus-6df.notion.site/GIT-22cad073c10b80abadc9ce625873c5a4?source=copy_link)
+
+### 코드리뷰 프로세스
+  - 🍃 [BE](https://scented-allosaurus-6df.notion.site/BE-22dad073c10b801cb2d7fdc1a2f1f10c?source=copy_link)
+  - 🤖 [AN](https://scented-allosaurus-6df.notion.site/AN-22dad073c10b8039b7f0e0d6ce69cb7a?source=copy_link)
 
 ### 📌 [ERD]()
 
