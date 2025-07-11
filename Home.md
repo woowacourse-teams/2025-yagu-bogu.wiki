@@ -9,7 +9,7 @@
 
 ### 📌 [프로젝트 소개](https://scented-allosaurus-6df.notion.site/22cad073c10b8030b3e5f5e11b76864e?source=copy_link)
 
-### 📌 [팀원 소개]()
+### 📌 [팀원 소개](https://scented-allosaurus-6df.notion.site/22dad073c10b8067b4eee0bfcf8dc0c5?source=copy_link)
 
 ### 📌 [페르소나 및 사용자 스토리 설명](https://scented-allosaurus-6df.notion.site/22cad073c10b8036a5e0f4c04a6a50c2?source=copy_link)
 
