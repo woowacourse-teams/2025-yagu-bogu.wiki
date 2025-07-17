@@ -12,13 +12,6 @@
 포라일 때 | 두리 | 우가 | 밍트
 
 
-<h2><strong>🔹 커밋 메시지 컨벤션</strong></h2>
-<ul>
-<li>참고: <a href="https://gist.github.com/stephenparish/9941e89d80e2bc58a153">커밋 메시지 컨벤션 Gist</a></li>
-<li>예: feat: 로그인 API 추가, fix: 로그인 오류 수정</li>
-</ul>
-
-
 ## **🔹 역할 기반 리뷰 분담**
 
 - 각 구성원이 매 PR마다 역할을 순환하며 담당
