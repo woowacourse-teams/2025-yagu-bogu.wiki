@@ -52,29 +52,22 @@
 
 <hr>
 <h2>✅ 2. 데이터베이스 선택</h2>
-<h3>🔸 선택 DB: <strong><code>PostgreSQL</code> + <code>PostGIS</code></strong></h3>
+<h3>🔸 선택 DB: <code>MySQL</code></h3>
 <h3>💡 선택 이유</h3>
 <ul>
-<li><strong><code>PostGIS</code> : 공간 데이터 검색 및 분석 기능</strong>
-<ul>
-<li><strong>지구 곡률을 반영한 정확한 거리 계산</strong>을 기본적으로 지원</li>
-<li>복잡한 곡률 계산을 <code>PostGIS</code>가 처리해주므로, <strong>핵심 기능 개발에 더 많은 시간을 투자</strong>할 수 있다고 판단</li>
+<li><strong>정형 데이터 설계와 관리</strong>에 최적화된 RDBMS 구조</li>
+<li><strong>팀원 전체가 익숙한 기술 스택</strong>으로 러닝 커브 최소화</li>
+<li><strong>오픈소스 라이선스</strong>로 라이선스 비용 부담 없음</li>
+<li><strong>방대한 커뮤니티</strong>를 통한 빠른 문제 해결</li>
 </ul>
-</li>
-<li><strong><code>PostgreSQL</code></strong>
-<ul>
-<li><strong>트랜잭션 처리와 정형 데이터 설계에 유리</strong>한 <code>RDBMS</code> 기반</li>
-</ul>
-</li>
-</ul>
-<h3>📌 PostGIS 주요 장점</h3>
+<h3>📌 MySql 주요 장점</h3>
 
 항목 | 설명
 -- | --
-공간 쿼리 | 거리 계산, 반경 내 검색, 영역 포함 여부 판단 등
-성능 | GiST 인덱스를 통한 빠른 공간 데이터 검색
-확장성 | 다양한 공간 함수 및 복잡한 연산 지원
-유지보수 | SQL 표준 기반으로 관리 용이 (초기 러닝 커브 존재하지만 극복 가능)
+성능 | InnoDB 스토리지 엔진의 효율적인 인덱싱과 쿼리 최적화
+안정성 | 검증된 안정적인 데이터베이스 시스템
+호환성 | 대부분의 프레임워크와 라이브러리에서 우수한 지원
+유지보수 | 직관적인 관리 도구와 간단한 설정으로 운영 부담 최소화
 
 ### PostgreSQL을 사용하지 않게 된 이유
 
@@ -87,6 +80,3 @@
 - 결론 : 사용자 위치 정보는 안드로이드 클라이언트에서만 처리하고, 서버에는 **방문 인증 성공 여부만 전달**하는 방식으로 변경
     
     - 이로 인해 서버에서의 위치 기반 계산이 불필요해졌고, **PostgreSQL과 PostGIS 사용도 중단한다**.
-
-
-<!-- notionvc: feb9aba9-d6a9-4111-8b99-b492e2610848 -->
