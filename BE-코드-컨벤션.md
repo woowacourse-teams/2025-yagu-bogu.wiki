@@ -109,4 +109,4 @@ void cancelReservation_alreadyCanceled() { ... }
 <ul>
 <li>클래스 상단에 <code>@Slf4j</code> 어노테이션 추가하여 로깅 수행</li>
 </ul>
-<!-- notionvc: b32b0c64-d15e-48ef-84fb-d98d0195ff34 -->
+<!-- notionvc: dbb15154-c55e-43c9-9c0b-53f3c9772714 -->
