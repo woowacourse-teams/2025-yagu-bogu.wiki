@@ -52,7 +52,8 @@
 
 <hr>
 <h2>✅ 2. 데이터베이스 선택</h2>
-<h3>🔸 선택 DB: <code>MySQL</code></h3>
+<h3>🔸 선택 DB: MySQL</h3>
+<li><strong>버전</strong>: <code>MySQL 8.4.5</code></li>
 <h3>💡 선택 이유</h3>
 <ul>
 <li><strong>정형 데이터 설계와 관리</strong>에 최적화된 RDBMS 구조</li>
