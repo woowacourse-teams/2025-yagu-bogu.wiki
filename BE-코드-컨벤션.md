@@ -61,16 +61,33 @@ void cancelReservation_alreadyCanceled() { ... }
 </ul>
 <hr>
 <h2>3. 🧩 어노테이션 &amp; final</h2>
-<h3>📌 어노테이션 순서</h3>
-<pre><code class="language-java">@Entity
-@NoArgsConstructor(access = AccessLevel.PROTECTED)
-@Getter
-</code></pre>
-<h3>📌 final 키워드</h3>
+<h3>어노테이션 순서</h3>
+
+1️⃣ | @Entity
+-- | --
+2️⃣ | @Table(name = "...")
+3️⃣ | @Id, @Column, @GeneratedValue 
+4️⃣ | @MappedSuperclass, @Embeddable, @Inheritance
+5️⃣ | @Getter, @Setter, @Builder
+6️⃣ | @NoArgsConstructor, @AllArgsConstructor
+7️⃣ | @JsonIgnoreProperties, @ToString, @EqualsAndHashCode 등
+
+
 <ul>
-<li>메서드 매개변수에는 final 사용</li>
-<li>지역 변수에는 final 사용 ❌</li>
+<li>주요 어노테이션(<code>ex) @Entity</code>)를 클래스와 가깝게 두기
+<ul>
+<li>코틀린 등 언어 전환이 있을 때, <code>멀리있는 어노테이션(ex) 롬복 어노테이션)</code>을 쉽게 제거할 수 있다.</li>
 </ul>
+</li>
+</ul>
+<pre><code class="language-java">@NoArgsConstructor(access = AccessLevel.PROTECTED)  // 4. 생성자 정책
+@Getter                         // 3. 코드 생성 규칙 (Lombok)
+@Table(name = &quot;members&quot;)        // 2. DB 테이블 매핑 정보
+@Entity                          // 1. 클래스의 역할 정의
+public class Member {
+    ...
+}
+</code></pre>
 <hr>
 <h2>4. 📦 Import 규칙</h2>
 <ul>
