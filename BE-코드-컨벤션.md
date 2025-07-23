@@ -137,11 +137,11 @@ E2E | ✅ | - @SpringBootTest(RANDOM_PORT)
 </ul>
 <h3>📌 테스트 메서드 네이밍</h3>
 <pre><code class="language-java">@Test
-@DisplayName(&quot;예약 취소를 성공한다&quot;)
+@DisplayName("예약 취소를 성공한다")
 void cancelReservation() { ... }
 
 @Test
-@DisplayName(&quot;예약 취소 실패 : 이미 취소된 예약이다.&quot;)
+@DisplayName("예외: 이미 취소된 예약을 예외가 발생한다")
 void cancelReservation_alreadyCanceled() { ... }
 </code></pre>
 <h3>📌 Given-When-Then 주석</h3>
