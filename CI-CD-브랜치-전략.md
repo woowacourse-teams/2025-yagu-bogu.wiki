@@ -19,8 +19,6 @@
 | `feat/an/*`  | 안드로이드 기능 단위 작업 브랜치 |
 | `feat/be/*`  | 백엔드 기능 단위 작업 브랜치 |
 
----
-
 ### 🔸 브랜치 흐름
 
 ```plaintext
@@ -33,6 +31,7 @@
             └── feat/be/signup-api
 ```
 
+---
 ### 🔸 CI/CD 자동화 흐름 
 <img width="311" height="313" alt="image" src="https://github.com/user-attachments/assets/a97114ab-7435-4562-8ae5-bb83dfc67e3b" />
 
