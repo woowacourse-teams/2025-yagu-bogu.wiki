@@ -33,7 +33,7 @@
             └── feat/be/signup-api
 ```
 
-## CI / CD
+### 🔸 CI/CD 자동화 흐름 
 <img width="311" height="313" alt="image" src="https://github.com/user-attachments/assets/a97114ab-7435-4562-8ae5-bb83dfc67e3b" />
 
 
