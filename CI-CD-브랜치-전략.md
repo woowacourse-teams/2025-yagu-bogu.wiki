@@ -32,3 +32,13 @@
        └── dev/be    ← 백엔드 개발 브랜치
             └── feat/be/signup-api
 ```
+
+## CI / CD
+<img width="311" height="313" alt="image" src="https://github.com/user-attachments/assets/a97114ab-7435-4562-8ae5-bb83dfc67e3b" />
+
+
+|**단계**|**목적**|**자동화 동작**|
+|---|---|---|
+|feat/* → dev-be (PR 생성)|기능 단위 개발 후 통합 전, **PR 안정성 검증**|dev-be로의 **PR 생성 시**, CI 자동 수행 (빌드/테스트)|
+|dev-be (Push 또는 PR 머지)|통합 브랜치의 전체 코드에 대해 **빌드 및 통합 테스트** 수행|dev-be 기준 **Push 발생 시**, CI 자동 수행|
+|dev-be → dev (머지)|통합 기능을 운영 브랜치로 반영, **자동 배포 실행**|dev 브랜치 기준 **Push 발생 시**, CI + CD 자동 수행|
