@@ -1,3 +1,4 @@
+# CI / CD 
 ## **🔹 브랜치 전략**
 <img width="863" height="505" alt="image" src="https://github.com/user-attachments/assets/e4ea63de-eb55-4fa5-b8d4-46ad6457d754" />
 
@@ -41,3 +42,14 @@
 |`feat/*` → `dev-be` (PR 생성)|기능 단위 개발 후 통합 전, **PR 안정성 검증**|dev-be로의 **PR 생성 시**, **CI** 자동 수행 (빌드/테스트)|
 |`dev-be` (Push 또는 PR 머지)|통합 브랜치의 전체 코드에 대해 **빌드 및 통합 테스트** 수행|dev-be 기준 **Push 발생 시**, **CI** 자동 수행|
 |`dev-be` → `dev` (머지)|통합 기능을 운영 브랜치로 반영, **자동 배포 실행**|dev 브랜치 기준 **Push 발생 시**, **CI + CD** 자동 수행|
+
+## **🔹 Self Hosted Runner**
+- `GitHub-hosted runner`: GitHub Actions에서 workflow를 실행할 때 사용하는 자동 제공되는 서버
+  - 유동적인 IP, 도메인
+- `Self Hosted Runner` : GitHub Actions workflow를 실행할 수 있도록 직접 운영하는 서버
+  - 고정 IP, 프라이빗 네트워크 환경에서 사용 가능
+
+### 사용 이유
+- 내부망 리소스(AWS RDS, 사내 서비스 등)에 접근해야 하는 경우 보안그룹에 IP 추가 필요
+- → GitHub-hosted runner는 IP가 매번 바뀌므로 불가능
+- → Self-hosted runner 사용
