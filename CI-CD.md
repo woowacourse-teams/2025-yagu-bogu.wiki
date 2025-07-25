@@ -51,5 +51,5 @@
 
 ### 사용 이유
 - 내부망 리소스(AWS RDS, 사내 서비스 등)에 접근해야 하는 경우 보안그룹에 IP 추가 필요
-- → GitHub-hosted runner는 IP가 매번 바뀌므로 불가능
-- → Self-hosted runner 사용
+- → `GitHub-hosted runner`는 IP가 매번 바뀌므로 불가능
+- → `Self-hosted runner` 사용
