@@ -45,18 +45,21 @@ get (무조건 있을 때) | find |  
 <li>선택사항이나, 테스트는 반드시 작성</li>
 </ul>
 <h3>📌 테스트 메서드 네이밍</h3>
-<pre><code class="language-java">@Test
-@DisplayName(&quot;예약 취소 성공&quot;)
+<pre><code class="language-java">
+
+@DisplayName("예약 취소를 성공한다")
+@Test
 void cancelReservation() { ... }
 
+@DisplayName("예외: 이미 취소된 예약이면 예외가 발생한다")
 @Test
-@DisplayName(&quot;예약 취소 실패 : 이미 취소된 예약&quot;)
 void cancelReservation_alreadyCanceled() { ... }
 </code></pre>
 <h3>📌 Given-When-Then 주석</h3>
 <pre><code class="language-java">// given
 // when
 // then
+
 </code></pre>
 <ul>
 <li>주석 뒤에는 한 칸 띄우기</li>
