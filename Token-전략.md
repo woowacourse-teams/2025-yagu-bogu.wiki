@@ -27,7 +27,7 @@
 <li><strong>전략</strong>: <strong><code>Refresh Token Rotation</code></strong>
 <ul>
 <li>한 번 사용된 <code>Refresh Token</code>은 폐기</li>
-<li>재사용 시 <code>**403 Forbidden**</code> 반환</li>
+<li>재사용 시 <code>403 Forbidden</code> 반환</li>
 <li>탈취 탐지 및 세션 하이재킹 방지</li>
 </ul>
 </li>
