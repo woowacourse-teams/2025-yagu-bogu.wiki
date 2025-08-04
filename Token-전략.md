@@ -26,7 +26,7 @@
 <ul>
 <li><strong>전략</strong>: <strong><code>Refresh Token Rotation</code></strong>
 <ul>
-<li>한 번 사용된 <code>Refresh Token</code>은 즉시 폐기</li>
+<li>한 번 사용된 <code>Refresh Token</code>은 폐기</li>
 <li>재사용 시 <code>**403 Forbidden**</code> 반환</li>
 <li>탈취 탐지 및 세션 하이재킹 방지</li>
 </ul>
@@ -34,7 +34,7 @@
 <li><strong>저장소</strong>:
 <ul>
 <li>현재: <strong><code>DB</code> 저장</strong></li>
-<li>추후 확장 가능: <code>**Redis</code>로 이전** (유효기간을 두어 관리가 편함)</li>
+<li>추후 확장 가능: <code>Redis</code>로 이전 (유효기간을 두어 관리가 편함)</li>
 </ul>
 </li>
 </ul>
@@ -45,7 +45,7 @@
 -- | -- | --
 Access Token 만료 | 401 Unauthorized | 재인증 필요
 Refresh Token 만료 또는 형식 오류 | 401 Unauthorized | 재로그인 필요
-폐기된 Refresh Token 재사용 | 403 Forbidden | 탈취 가능성 — 강제 로그아웃 등 대응
+폐기된 Refresh Token 재사용 | 403 Forbidden | 탈취 가능 (강제 로그아웃 예정)
 
 
 <blockquote>
