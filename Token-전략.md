@@ -47,8 +47,15 @@ Access Token 만료 | 401 Unauthorized | 재인증 필요
 Refresh Token 만료 또는 형식 오류 | 401 Unauthorized | 재로그인 필요
 폐기된 Refresh Token 재사용 | 403 Forbidden | 탈취 가능 (강제 로그아웃 예정)
 
+<h2><strong>🕒 Token 만료 시간</strong></h2>
+
+종류 | 설정 키 | 기본값 | 설명
+-- | -- | -- | --
+Access Token | security.jwt.access-token.expire-length | 900 | 15분 (단위: 초)
+Refresh Token | security.jwt.refresh-token.expire-length | 1209600 | 14일 (단위: 초)
+
 
 <blockquote>
 <p>토큰 만료 단위는 모두 <strong>초(seconds)</strong></p>
 </blockquote>
-<!-- notionvc: d26407a5-7cf9-4fff-b9b0-5dde47f8fce6 -->
+<!-- notionvc: 97c27a87-dbb5-494b-b419-b7d2450461c4 -->
