@@ -1,7 +1,3 @@
-# 인증 전략 및 flow
-## 구글 Auth 로그인 Flow
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/801ce266-d31d-4a5b-be46-43fd72c6a063" />
-
 <h1><strong>🔐 Token 전략</strong></h1>
 <h2><strong>✅ Access Token</strong></h2>
 <ul>
@@ -63,3 +59,6 @@ Refresh Token | security.jwt.refresh-token.expire-length | 1209600 | 14일 (단�
 <p>토큰 만료 단위는 모두 <strong>초(seconds)</strong></p>
 </blockquote>
 <!-- notionvc: 97c27a87-dbb5-494b-b419-b7d2450461c4 -->
+
+# Google 로그인 인증 flow
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/801ce266-d31d-4a5b-be46-43fd72c6a063" />
