@@ -1,36 +1,16 @@
 # CI / CD 
 ## **🔹 브랜치 전략**
-<img width="863" height="505" alt="image" src="https://github.com/user-attachments/assets/e4ea63de-eb55-4fa5-b8d4-46ad6457d754" />
+<img width="793" height="747" alt="image" src="https://github.com/user-attachments/assets/9b531d21-4142-4585-85fe-c49ddda19f94" />
 
-- `main`은 항상 최신 릴리즈 버전만 반영
-  - 앱스토어에 **최초 배포 완료된 시점부터 `main` 브랜치를 생성**하고, 이후에는 **배포된 안정 버전만 `main`에 병합**
-  - **초기 개발 단계**에서는 `main`을 사용하지 않음
 
-- `dev/an`, `dev/be`에서 각자 개발, `dev`로 병합하여 통합 테스트 진행
-  - 충돌하기 쉬운 단일 레포 구조에서 파트별로 분리하여 충돌 가능성을 낮춤 
-
-### 🔸 브랜치 구조 요약
-
-| 브랜치       | 역할 설명 |
-|--------------|-----------|
-| `main`       | 앱스토어에 실제 배포된 버전만 관리하는 **안정 브랜치** |
-| `dev`        | 안드로이드와 백엔드 코드 통합 테스트용 **공용 개발 브랜치** |
-| `dev/an`     | 안드로이드 전용 개발 브랜치 |
-| `dev/be`     | 백엔드 전용 개발 브랜치 |
-| `feat/an/*`  | 안드로이드 기능 단위 작업 브랜치 |
-| `feat/be/*`  | 백엔드 기능 단위 작업 브랜치 |
-
-### 🔸 브랜치 흐름
-
-```plaintext
-📦 main         ← 앱스토어 배포 기준 릴리즈 브랜치
-  ↑
-  └── dev       ← 전체 통합 개발 브랜치
-       ├── dev/an    ← 안드로이드 개발 브랜치
-       │    └── feat/an/login-screen
-       └── dev/be    ← 백엔드 개발 브랜치
-            └── feat/be/signup-api
-```
+| 브랜치         | 역할                       | 트리거                     | 주요 동작                                                    | 배포 환경                    |
+| ----------- | ------------------------ | ----------------------- | -------------------------------------------------------- | ------------------------ |
+| `feat/*`    | 기능 단위 작업 브랜치             | PR                      | Gradle 테스트 + 빌드                                          | 없음                       |
+| `dev-an`    | 안드로이드 전용 기능 개발/테스트       | Push / PR               | Gradle 테스트 + 빌드                                          | 없음 (CI 전용)               |
+| `dev-be`    | 백엔드 전용 기능 개발/테스트         | Push / PR               | Gradle 테스트 + 빌드                                          | 없음 (CI 전용)               |
+| `dev`       | 통합 개발 브랜치 (Android + BE) | Push                    | Gradle 테스트 → Docker 이미지 빌드 및 `dev-latest` 태깅 → Dev 서버 배포 | self-hosted (develop)    |
+| `release/*` | 다음 배포 릴리즈 후보 검증용 브랜치     | -                       | -                                                        | 없음                       |
+| `main`      | 실제 서비스 릴리즈 브랜치           | PR 머지(`release → main`) | SemVer 자동 버전 결정 + Git 태그 + Blue-Green Prod 배포            | self-hosted (production) |
 
 ---
 ### 🔸 CI/CD 자동화 흐름 
