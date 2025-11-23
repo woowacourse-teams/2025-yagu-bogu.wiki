@@ -76,12 +76,6 @@ Kotlin: 2.1.0
     - **가독성 높은 Fluent API**: 자연어에 가까운 체이닝 방식(`assertThat(list).isNotEmpty()`)으로 **테스트 의도를 명확히 표현**
     - **JUnit과의 호환성**: JUnit과 잘 통합되어 있어 함께 사용하기에 적합
 
-### **지도**
-
-- Google Map API
-    - [https://mapsplatform.google.com/?utm_experiment=13102543](https://mapsplatform.google.com/?utm_experiment=13102543)
-    
-
 ### **로그인**
 
 - Google Login
